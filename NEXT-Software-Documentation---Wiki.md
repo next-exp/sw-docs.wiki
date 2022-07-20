@@ -1,23 +1,21 @@
-# NEXT Software Documentation
-
 Welcome to the sw-docs wiki! In this webpage you can find some guidelines about how to contribute or how to write documentation. 
 
-## Documentation Guidelines
+# Documentation Guidelines
 
 The software documentation included in readthedocs writen in reStructured Text (RST). It is an easy to read markup syntax, designed for extensibility. In addition, we use Sphinx, a tool that makes easier to create visual and beautiful documentation. A useful guide about how to use Sphinx (and sublime) can be found [here](https://sublime-and-sphinx-guide.readthedocs.io/en/latest/index.html#).
 
-### IC Cities Documentation
+## IC Cities Documentation
 Whenever a new city is included in IC, its documentation has to be added in the readthedocs. It should be an extension of the small description included in the code: 
 
 ![imagen](https://user-images.githubusercontent.com/68392048/179838665-8d1ccddc-fccf-41cd-a432-efda8af976b7.png)
 
 As a template/example, Irene ([readthedocs](https://next-exp-sw.readthedocs.io/en/latest/irene.html), [code](https://raw.githubusercontent.com/next-exp/sw-docs/main/docs/source/irene.rst)) can be used. In the Workflow section, the maximum amount of the details are expected (including drawings, and plots). Addition details about this can be found in [doc-db](https://next.ific.uv.es/DocDB/0013/001354/001/2022067_CMSoftware_v2.pdf) (back-up slides).
 
-## How to contribute
+# How to contribute
 
 This repository, as the others in next-exp, follow a specific git workflow. More information about it, can be found on [readthedocs-workflow](https://next-exp-sw.readthedocs.io/en/latest/workflow.html). Whenever some new documentation want to be added into the main repository, a PR should be created about it. 
 
-### Test your documentation in your local machine
+## Test your documentation in your local machine
 
 When contributing to documentation, you can check your read-the-docs status in your local computer before pushing the changes to the local branch. In order to do so, you need to have `sphinx` installed, together with an extension (`sphinx-autodoc-typehints`) and the sphinx theme (`sphinx_rtd_theme`). The three of them can be instaled by `pip install`. Afterwards, you can run 
 
@@ -33,7 +31,7 @@ file:///path_to_repository/sw-docs/docs/build/html/index.html
 
 **NOTE: It is recommended to check the html using incognito mode in your browser. Otherwise, cookies need to be erased everytime a new change is added.**
 
-### Contribute with your documentation 
+## Contribute with your documentation 
 
 Whenever a new Pull Request (PR) is added in this repository, a read-the-docs link should created to simplify the review. Read-the-docs links are created signing in on the [readthedocs-webpage](https://readthedocs.org/) with your GitHub account:
 * import a new project from the forked repository (`user_name/sw-docs`):
