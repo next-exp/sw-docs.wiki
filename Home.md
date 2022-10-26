@@ -47,3 +47,14 @@ Whenever a new Pull Request (PR) is added in this repository, a read-the-docs li
 
 
 **IMPORTANT: Project should be erased once the PR is approved**.
+
+## Reviewer Guidelines
+Are you reviewieng any part of the documentation? These are the guidelines you have to follow when doing any type of review:
+* Check not only the documentation code, but also the readthedocs link provided in the PR.
+* Check that content in PR fits accordingly in the PDF format of the readthedocs: tables, figures, etc.
+* Whenever you introduce a variable, units need to be specified. Units need to be defined with math format. 
+* Figures do not include caption, but they need to be mentioned in the text, either before or after they are inserted.
+* For IC cities:
+   * All configuration parameters for each city need to be described in the config section, including units.
+   * All configuration parameters need to mentioned along the workflow description of the city.
+   * Whenever another city is mentioned, reference it using `:doc:name_city`
