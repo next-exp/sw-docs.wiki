@@ -58,6 +58,7 @@ Are you reviewieng any part of the documentation? These are the guidelines you h
 * Check that content in PR fits accordingly in the PDF format of the readthedocs: tables, figures, etc.
 * Units are defined with math format (`:math:`)
 * Figures do not include caption, but they need to be mentioned in the text, either before or after they are inserted.
+* Check that all the links pointing to other parts of the documentation, or outside the readthedocs, are pointing correctly.
 * For IC cities:
    * All configuration parameters for each city need to be described in the config section.
    * All configuration parameters need to mentioned along the workflow description of the city.
