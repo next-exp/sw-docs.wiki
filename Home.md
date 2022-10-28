@@ -11,6 +11,11 @@ Whenever a new city is included in IC, its documentation has to be added in the 
 
 As a template/example, Irene ([readthedocs](https://next-exp-sw.readthedocs.io/en/latest/irene.html), [code](https://raw.githubusercontent.com/next-exp/sw-docs/main/docs/source/irene.rst)) can be used. In the Workflow section, the maximum amount of the details are expected (including drawings, and plots). Addition details about this can be found in [doc-db](https://next.ific.uv.es/DocDB/0013/001354/001/2022067_CMSoftware_v2.pdf) (back-up slides).
 
+## PDF format
+The readthedocs the documentation can be read in PDF format. You should check that any change should be readable also there. Open the webpage in your browser and click in the *'latest'* option in the corner left. Afterwards, in *Downloads* section follow the *pdf* link. 
+
+![imagen](https://user-images.githubusercontent.com/68392048/198594346-f0a5edd1-209b-40a9-9cbe-353ae0a99ffe.png)
+
 # How to contribute
 
 This repository, as the others in next-exp, follow a specific git workflow. More information about it, can be found on [readthedocs-workflow](https://next-exp-sw.readthedocs.io/en/latest/workflow.html). Whenever some new documentation want to be added into the main repository, a PR should be created about it. 
